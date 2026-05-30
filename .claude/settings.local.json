@@ -1,0 +1,15 @@
+{
+  "permissions": {
+    "allow": [
+      "Read(//Users/killianrousset/**)",
+      "Bash(npm create *)",
+      "Bash(npm install *)",
+      "Bash(npm run *)",
+      "Bash(curl -s http://localhost:5173)",
+      "Bash(curl -s http://localhost:5173/)",
+      "Bash(pkill -f \"vite --port 5173\")",
+      "Read(//tmp/**)",
+      "Bash(curl -s http://localhost:3000)"
+    ]
+  }
+}
